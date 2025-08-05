@@ -1,0 +1,775 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|c:\\users\\admin\\source\\repos\\personeltakipsistemii\\personeltakipsistemii\\frmraporal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmraporal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmkayitol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmkayitol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmkayitol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmkayitol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmgrafik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmgrafik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmizinonay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmizinonay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmizinonay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmizinonay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmmaasguncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmmaasguncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmmaasguncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmmaasguncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmpersonel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmpersonel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmpersonel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmpersonel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmpersonelbilgiguncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmpersonelbilgiguncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmpersonelbilgiguncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmpersonelbilgiguncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmpersonelekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmpersonelekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmpersonelekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmpersonelekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmraporal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmraporal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmsifredegistir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmsifredegistir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmsifredegistir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmsifredegistir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmtalepgoruntule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmtalepgoruntule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmtalepgoruntule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmtalepgoruntule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmtaleplerim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmtaleplerim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmtaleplerim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmtaleplerim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmyoneticipaneli.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmyoneticipaneli.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmyoneticipaneli.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmyoneticipaneli.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmgrafik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmgrafik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmgrafik.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmgrafik.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmgrafik.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmgrafik.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|PersonelTakipSistemii||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\veritabaniislemleri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\veritabaniislemleri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmraporal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmraporal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmpersonelekle.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmpersonelekle.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmyoneticipaneli.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmyoneticipaneli.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmmaasguncelle.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmmaasguncelle.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmizinonay.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmizinonay.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmtalepgoruntule.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmtalepgoruntule.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmtaleplerim.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmtaleplerim.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmtalepgoruntule.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmtalepgoruntule.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmsifredegistir.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmsifredegistir.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmpersonelbilgiguncelle.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmpersonelbilgiguncelle.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmpersonelbilgiguncelle.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmpersonelbilgiguncelle.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmpersonel.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmpersonel.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmkayitol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmkayitol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmgiris.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmgiris.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmgiris.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmgiris.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\personeltakipsistemii\\frmkayitol.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{E1025F1C-2358-4195-B60C-1D4479F13A3A}|PersonelTakipSistemii\\PersonelTakipSistemii.csproj|solutionrelative:personeltakipsistemii\\frmkayitol.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 456,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 162,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmMaasGuncelle.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmMaasGuncelle.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmMaasGuncelle.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmMaasGuncelle.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmMaasGuncelle.cs",
+              "ViewState": "AQIAAHgAAAAAAAAAAAAAACwAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:31:13.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmRaporAl.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmRaporAl.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmRaporAl.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmRaporAl.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmRaporAl.cs",
+              "ViewState": "AQIAAFcAAAAAAAAAAAAAAF8AAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T12:15:35.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmKayitOl.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmKayitOl.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmKayitOl.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmKayitOl.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmKayitOl.cs",
+              "ViewState": "AQIAAHsAAAAAAAAAAAAAAIQAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T05:34:59.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmKayitOl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmKayitOl.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmKayitOl.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmKayitOl.cs [Design]",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmKayitOl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T11:51:14.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmGiris.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmGiris.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmGiris.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmGiris.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmGiris.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAAAAgAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T16:33:35.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmGiris.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmGiris.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmGiris.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmGiris.cs [Design]",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmGiris.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T16:33:32.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmGrafik.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmGrafik.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmGrafik.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmGrafik.cs [Design]",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmGrafik.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T21:27:11.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmIzinOnay.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmIzinOnay.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmIzinOnay.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmIzinOnay.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmIzinOnay.cs",
+              "ViewState": "AQIAAHAAAAAAAAAAAAAAwCwAAABKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:43:02.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmIzinOnay.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmIzinOnay.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmIzinOnay.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmIzinOnay.cs [Design]",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmIzinOnay.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:20:05.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmMaasGuncelle.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmMaasGuncelle.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmMaasGuncelle.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmMaasGuncelle.cs [Design]",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmMaasGuncelle.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:20:20.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmPersonel.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonel.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmPersonel.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonel.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmPersonel.cs",
+              "ViewState": "AQIAAHAAAAAAAAAAAAAowIgAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T13:34:07.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmPersonel.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonel.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmPersonel.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonel.cs [Design]",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmPersonel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T13:34:05.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmPersonelBilgiGuncelle.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonelBilgiGuncelle.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmPersonelBilgiGuncelle.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonelBilgiGuncelle.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmPersonelBilgiGuncelle.cs",
+              "ViewState": "AQIAAJcAAAAAAAAAAAAQwGQAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T07:16:02.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmPersonelBilgiGuncelle.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonelBilgiGuncelle.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmPersonelBilgiGuncelle.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonelBilgiGuncelle.cs [Design]",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmPersonelBilgiGuncelle.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T08:38:50.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmPersonelEkle.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonelEkle.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmPersonelEkle.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonelEkle.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmPersonelEkle.cs",
+              "ViewState": "AQIAAKwAAAAAAAAAAAAAAKsAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:48:10.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmPersonelEkle.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonelEkle.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmPersonelEkle.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonelEkle.cs [Design]",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmPersonelEkle.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:28:36.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmRaporAl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmRaporAl.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmRaporAl.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmRaporAl.cs [Design]",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmRaporAl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T05:14:52.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmSifreDegistir.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmSifreDegistir.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmSifreDegistir.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmSifreDegistir.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmSifreDegistir.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAIkAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T07:17:37.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmSifreDegistir.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmSifreDegistir.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmSifreDegistir.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmSifreDegistir.cs [Design]",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmSifreDegistir.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T05:05:53.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmTalepGoruntule.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmTalepGoruntule.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmTalepGoruntule.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmTalepGoruntule.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmTalepGoruntule.cs",
+              "ViewState": "AQIAAIgAAAAAAAAAAAAAAJQAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T08:28:40.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmTalepGoruntule.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmTalepGoruntule.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmTalepGoruntule.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmTalepGoruntule.cs [Design]",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmTalepGoruntule.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T15:11:22.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "frmTaleplerim.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmTaleplerim.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmTaleplerim.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmTaleplerim.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmTaleplerim.cs",
+              "ViewState": "AQIAAHkAAAAAAAAAAAAAAGgAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T07:18:56.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "frmTaleplerim.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmTaleplerim.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmTaleplerim.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmTaleplerim.cs [Design]",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmTaleplerim.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T14:39:42.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "frmYoneticiPaneli.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmYoneticiPaneli.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmYoneticiPaneli.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmYoneticiPaneli.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmYoneticiPaneli.cs",
+              "ViewState": "AQIAAHwAAAAAAAAAAAAQwIoAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T06:42:16.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "frmYoneticiPaneli.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmYoneticiPaneli.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmYoneticiPaneli.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmYoneticiPaneli.cs [Design]",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmYoneticiPaneli.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T11:22:50.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "frmGrafik.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmGrafik.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmGrafik.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmGrafik.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmGrafik.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAMwBUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T21:34:12.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "frmGrafik.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmGrafik.Designer.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmGrafik.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmGrafik.Designer.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmGrafik.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACwAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T21:40:53.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "frmGrafik.resx",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmGrafik.resx",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmGrafik.resx",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmGrafik.resx",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmGrafik.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-05T14:25:02.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PersonelTakipSistemii",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\PersonelTakipSistemii.csproj",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\PersonelTakipSistemii.csproj",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\PersonelTakipSistemii.csproj",
+              "RelativeToolTip": "PersonelTakipSistemii\\PersonelTakipSistemii.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-31T03:59:52.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\Program.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\Program.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T06:45:38.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "VeritabaniIslemleri.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\VeritabaniIslemleri.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\VeritabaniIslemleri.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\VeritabaniIslemleri.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\VeritabaniIslemleri.cs",
+              "ViewState": "AQIAAA0BAAAAAAAAAAAAABYBAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T05:33:04.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "frmRaporAl.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmRaporAl.Designer.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmRaporAl.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmRaporAl.Designer.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmRaporAl.Designer.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAAwDcAAABYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T05:37:56.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "frmPersonelEkle.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonelEkle.Designer.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmPersonelEkle.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonelEkle.Designer.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmPersonelEkle.Designer.cs",
+              "ViewState": "AQIAAMAAAAAAAAAAAAAAAOsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:47:49.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "frmYoneticiPaneli.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmYoneticiPaneli.Designer.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmYoneticiPaneli.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmYoneticiPaneli.Designer.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmYoneticiPaneli.Designer.cs",
+              "ViewState": "AQIAALcAAAAAAAAAAAAAALcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:46:57.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "frmMaasGuncelle.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmMaasGuncelle.Designer.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmMaasGuncelle.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmMaasGuncelle.Designer.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmMaasGuncelle.Designer.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAAwDQAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:36:30.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "frmIzinOnay.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmIzinOnay.Designer.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmIzinOnay.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmIzinOnay.Designer.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmIzinOnay.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAJgAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:47:19.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "frmTalepGoruntule.resx",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmTalepGoruntule.resx",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmTalepGoruntule.resx",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmTalepGoruntule.resx",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmTalepGoruntule.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-03T08:12:14.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "frmTaleplerim.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmTaleplerim.Designer.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmTaleplerim.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmTaleplerim.Designer.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmTaleplerim.Designer.cs",
+              "ViewState": "AQIAAKgAAAAAAAAAAAAAAKgAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T15:11:47.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "frmTalepGoruntule.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmTalepGoruntule.Designer.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmTalepGoruntule.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmTalepGoruntule.Designer.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmTalepGoruntule.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAJQAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T11:52:36.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "frmSifreDegistir.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmSifreDegistir.Designer.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmSifreDegistir.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmSifreDegistir.Designer.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmSifreDegistir.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAI8AAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T13:41:59.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "frmPersonelBilgiGuncelle.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonelBilgiGuncelle.Designer.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmPersonelBilgiGuncelle.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonelBilgiGuncelle.Designer.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmPersonelBilgiGuncelle.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T12:08:29.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "frmPersonelBilgiGuncelle.resx",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonelBilgiGuncelle.resx",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmPersonelBilgiGuncelle.resx",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonelBilgiGuncelle.resx",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmPersonelBilgiGuncelle.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-01T07:16:48.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "frmPersonel.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonel.Designer.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmPersonel.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmPersonel.Designer.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmPersonel.Designer.cs",
+              "ViewState": "AQIAAJMBAAAAAAAAAAAAAKABAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T13:34:19.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "frmKayitOl.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmKayitOl.Designer.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmKayitOl.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmKayitOl.Designer.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmKayitOl.Designer.cs",
+              "ViewState": "AQIAAFEAAAAAAAAAAAAAwJIBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T05:35:02.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "frmGiris.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmGiris.Designer.cs",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmGiris.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmGiris.Designer.cs",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmGiris.Designer.cs",
+              "ViewState": "AQIAAJgAAAAAAAAAAAAgwLEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T16:35:08.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "frmGiris.resx",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmGiris.resx",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmGiris.resx",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmGiris.resx",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmGiris.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-07-31T13:07:26.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "frmKayitOl.resx",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmKayitOl.resx",
+              "RelativeDocumentMoniker": "PersonelTakipSistemii\\frmKayitOl.resx",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PersonelTakipSistemii\\PersonelTakipSistemii\\frmKayitOl.resx",
+              "RelativeToolTip": "PersonelTakipSistemii\\frmKayitOl.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-07-31T13:13:40.129Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
